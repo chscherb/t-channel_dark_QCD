@@ -1,6 +1,6 @@
 # This file was automatically created by FeynRules 2.3.49
 # Mathematica version: 13.0.1 for Linux x86 (64-bit) (January 29, 2022)
-# Date: Wed 5 Apr 2023 15:13:28
+# Date: Tue 1 Dec 2026 17:14:55
 
 
 from object_library import all_decays, Decay
@@ -18,9 +18,9 @@ Decay_c = Decay(name = 'Decay_c',
                 partial_widths = {(P.W__plus__,P.b):'(((3*CKM2x3*ee**2*MB**2*complexconjugate(CKM2x3))/(2.*sw**2) + (3*CKM2x3*ee**2*MC**2*complexconjugate(CKM2x3))/(2.*sw**2) + (3*CKM2x3*ee**2*MB**4*complexconjugate(CKM2x3))/(2.*MW**2*sw**2) - (3*CKM2x3*ee**2*MB**2*MC**2*complexconjugate(CKM2x3))/(MW**2*sw**2) + (3*CKM2x3*ee**2*MC**4*complexconjugate(CKM2x3))/(2.*MW**2*sw**2) - (3*CKM2x3*ee**2*MW**2*complexconjugate(CKM2x3))/sw**2)*cmath.sqrt(MB**4 - 2*MB**2*MC**2 + MC**4 - 2*MB**2*MW**2 - 2*MC**2*MW**2 + MW**4))/(96.*cmath.pi*abs(MC)**3)',
                                   (P.W__plus__,P.d):'(((3*CKM2x1*ee**2*MC**2*complexconjugate(CKM2x1))/(2.*sw**2) + (3*CKM2x1*ee**2*MD**2*complexconjugate(CKM2x1))/(2.*sw**2) + (3*CKM2x1*ee**2*MC**4*complexconjugate(CKM2x1))/(2.*MW**2*sw**2) - (3*CKM2x1*ee**2*MC**2*MD**2*complexconjugate(CKM2x1))/(MW**2*sw**2) + (3*CKM2x1*ee**2*MD**4*complexconjugate(CKM2x1))/(2.*MW**2*sw**2) - (3*CKM2x1*ee**2*MW**2*complexconjugate(CKM2x1))/sw**2)*cmath.sqrt(MC**4 - 2*MC**2*MD**2 + MD**4 - 2*MC**2*MW**2 - 2*MD**2*MW**2 + MW**4))/(96.*cmath.pi*abs(MC)**3)',
                                   (P.W__plus__,P.s):'(((3*CKM2x2*ee**2*MC**2*complexconjugate(CKM2x2))/(2.*sw**2) + (3*CKM2x2*ee**2*MS**2*complexconjugate(CKM2x2))/(2.*sw**2) + (3*CKM2x2*ee**2*MC**4*complexconjugate(CKM2x2))/(2.*MW**2*sw**2) - (3*CKM2x2*ee**2*MC**2*MS**2*complexconjugate(CKM2x2))/(MW**2*sw**2) + (3*CKM2x2*ee**2*MS**4*complexconjugate(CKM2x2))/(2.*MW**2*sw**2) - (3*CKM2x2*ee**2*MW**2*complexconjugate(CKM2x2))/sw**2)*cmath.sqrt(MC**4 - 2*MC**2*MS**2 + MS**4 - 2*MC**2*MW**2 - 2*MS**2*MW**2 + MW**4))/(96.*cmath.pi*abs(MC)**3)',
-                                  (P.X,P.dDark1):'((-3*Kappa1x2**2*MassX**2 + 3*Kappa1x2**2*MC**2 + 3*Kappa1x2**2*MDarkq1**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MC**2 + MC**4 - 2*MassX**2*MDarkq1**2 - 2*MC**2*MDarkq1**2 + MDarkq1**4))/(96.*cmath.pi*abs(MC)**3)',
-                                  (P.X,P.dDark2):'((-3*Kappa2x2**2*MassX**2 + 3*Kappa2x2**2*MC**2 + 3*Kappa2x2**2*MDarkq2**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MC**2 + MC**4 - 2*MassX**2*MDarkq2**2 - 2*MC**2*MDarkq2**2 + MDarkq2**4))/(96.*cmath.pi*abs(MC)**3)',
-                                  (P.X,P.dDark3):'((-3*Kappa3x2**2*MassX**2 + 3*Kappa3x2**2*MC**2 + 3*Kappa3x2**2*MDarkq3**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MC**2 + MC**4 - 2*MassX**2*MDarkq3**2 - 2*MC**2*MDarkq3**2 + MDarkq3**4))/(96.*cmath.pi*abs(MC)**3)'})
+                                  (P.X,P.dDark1__tilde__):'((-3*Kappa1x2**2*MassX**2 + 3*Kappa1x2**2*MC**2 + 3*Kappa1x2**2*MDarkq1**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MC**2 + MC**4 - 2*MassX**2*MDarkq1**2 - 2*MC**2*MDarkq1**2 + MDarkq1**4))/(96.*cmath.pi*abs(MC)**3)',
+                                  (P.X,P.dDark2__tilde__):'((-3*Kappa2x2**2*MassX**2 + 3*Kappa2x2**2*MC**2 + 3*Kappa2x2**2*MDarkq2**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MC**2 + MC**4 - 2*MassX**2*MDarkq2**2 - 2*MC**2*MDarkq2**2 + MDarkq2**4))/(96.*cmath.pi*abs(MC)**3)',
+                                  (P.X,P.dDark3__tilde__):'((-3*Kappa3x2**2*MassX**2 + 3*Kappa3x2**2*MC**2 + 3*Kappa3x2**2*MDarkq3**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MC**2 + MC**4 - 2*MassX**2*MDarkq3**2 - 2*MC**2*MDarkq3**2 + MDarkq3**4))/(96.*cmath.pi*abs(MC)**3)'})
 
 Decay_d = Decay(name = 'Decay_d',
                 particle = P.d,
@@ -30,21 +30,21 @@ Decay_d = Decay(name = 'Decay_d',
 
 Decay_dDark1 = Decay(name = 'Decay_dDark1',
                      particle = P.dDark1,
-                     partial_widths = {(P.X__tilde__,P.c):'((-3*Kappa1x2**2*MassX**2 + 3*Kappa1x2**2*MC**2 + 3*Kappa1x2**2*MDarkq1**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MC**2 + MC**4 - 2*MassX**2*MDarkq1**2 - 2*MC**2*MDarkq1**2 + MDarkq1**4))/(32.*cmath.pi*abs(MDarkq1)**3)',
-                                       (P.X__tilde__,P.t):'((-3*Kappa1x3**2*MassX**2 + 3*Kappa1x3**2*MDarkq1**2 + 3*Kappa1x3**2*MT**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq1**2 + MDarkq1**4 - 2*MassX**2*MT**2 - 2*MDarkq1**2*MT**2 + MT**4))/(32.*cmath.pi*abs(MDarkq1)**3)',
-                                       (P.X__tilde__,P.u):'((-3*Kappa1x1**2*MassX**2 + 3*Kappa1x1**2*MDarkq1**2 + 3*Kappa1x1**2*MU**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq1**2 + MDarkq1**4 - 2*MassX**2*MU**2 - 2*MDarkq1**2*MU**2 + MU**4))/(32.*cmath.pi*abs(MDarkq1)**3)'})
+                     partial_widths = {(P.X,P.c__tilde__):'((-3*Kappa1x2**2*MassX**2 + 3*Kappa1x2**2*MC**2 + 3*Kappa1x2**2*MDarkq1**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MC**2 + MC**4 - 2*MassX**2*MDarkq1**2 - 2*MC**2*MDarkq1**2 + MDarkq1**4))/(32.*cmath.pi*abs(MDarkq1)**3)',
+                                       (P.X,P.t__tilde__):'((-3*Kappa1x3**2*MassX**2 + 3*Kappa1x3**2*MDarkq1**2 + 3*Kappa1x3**2*MT**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq1**2 + MDarkq1**4 - 2*MassX**2*MT**2 - 2*MDarkq1**2*MT**2 + MT**4))/(32.*cmath.pi*abs(MDarkq1)**3)',
+                                       (P.X,P.u__tilde__):'((-3*Kappa1x1**2*MassX**2 + 3*Kappa1x1**2*MDarkq1**2 + 3*Kappa1x1**2*MU**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq1**2 + MDarkq1**4 - 2*MassX**2*MU**2 - 2*MDarkq1**2*MU**2 + MU**4))/(32.*cmath.pi*abs(MDarkq1)**3)'})
 
 Decay_dDark2 = Decay(name = 'Decay_dDark2',
                      particle = P.dDark2,
-                     partial_widths = {(P.X__tilde__,P.c):'((-3*Kappa2x2**2*MassX**2 + 3*Kappa2x2**2*MC**2 + 3*Kappa2x2**2*MDarkq2**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MC**2 + MC**4 - 2*MassX**2*MDarkq2**2 - 2*MC**2*MDarkq2**2 + MDarkq2**4))/(32.*cmath.pi*abs(MDarkq2)**3)',
-                                       (P.X__tilde__,P.t):'((-3*Kappa2x3**2*MassX**2 + 3*Kappa2x3**2*MDarkq2**2 + 3*Kappa2x3**2*MT**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq2**2 + MDarkq2**4 - 2*MassX**2*MT**2 - 2*MDarkq2**2*MT**2 + MT**4))/(32.*cmath.pi*abs(MDarkq2)**3)',
-                                       (P.X__tilde__,P.u):'((-3*Kappa2x1**2*MassX**2 + 3*Kappa2x1**2*MDarkq2**2 + 3*Kappa2x1**2*MU**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq2**2 + MDarkq2**4 - 2*MassX**2*MU**2 - 2*MDarkq2**2*MU**2 + MU**4))/(32.*cmath.pi*abs(MDarkq2)**3)'})
+                     partial_widths = {(P.X,P.c__tilde__):'((-3*Kappa2x2**2*MassX**2 + 3*Kappa2x2**2*MC**2 + 3*Kappa2x2**2*MDarkq2**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MC**2 + MC**4 - 2*MassX**2*MDarkq2**2 - 2*MC**2*MDarkq2**2 + MDarkq2**4))/(32.*cmath.pi*abs(MDarkq2)**3)',
+                                       (P.X,P.t__tilde__):'((-3*Kappa2x3**2*MassX**2 + 3*Kappa2x3**2*MDarkq2**2 + 3*Kappa2x3**2*MT**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq2**2 + MDarkq2**4 - 2*MassX**2*MT**2 - 2*MDarkq2**2*MT**2 + MT**4))/(32.*cmath.pi*abs(MDarkq2)**3)',
+                                       (P.X,P.u__tilde__):'((-3*Kappa2x1**2*MassX**2 + 3*Kappa2x1**2*MDarkq2**2 + 3*Kappa2x1**2*MU**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq2**2 + MDarkq2**4 - 2*MassX**2*MU**2 - 2*MDarkq2**2*MU**2 + MU**4))/(32.*cmath.pi*abs(MDarkq2)**3)'})
 
 Decay_dDark3 = Decay(name = 'Decay_dDark3',
                      particle = P.dDark3,
-                     partial_widths = {(P.X__tilde__,P.c):'((-3*Kappa3x2**2*MassX**2 + 3*Kappa3x2**2*MC**2 + 3*Kappa3x2**2*MDarkq3**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MC**2 + MC**4 - 2*MassX**2*MDarkq3**2 - 2*MC**2*MDarkq3**2 + MDarkq3**4))/(32.*cmath.pi*abs(MDarkq3)**3)',
-                                       (P.X__tilde__,P.t):'((-3*Kappa3x3**2*MassX**2 + 3*Kappa3x3**2*MDarkq3**2 + 3*Kappa3x3**2*MT**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq3**2 + MDarkq3**4 - 2*MassX**2*MT**2 - 2*MDarkq3**2*MT**2 + MT**4))/(32.*cmath.pi*abs(MDarkq3)**3)',
-                                       (P.X__tilde__,P.u):'((-3*Kappa3x1**2*MassX**2 + 3*Kappa3x1**2*MDarkq3**2 + 3*Kappa3x1**2*MU**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq3**2 + MDarkq3**4 - 2*MassX**2*MU**2 - 2*MDarkq3**2*MU**2 + MU**4))/(32.*cmath.pi*abs(MDarkq3)**3)'})
+                     partial_widths = {(P.X,P.c__tilde__):'((-3*Kappa3x2**2*MassX**2 + 3*Kappa3x2**2*MC**2 + 3*Kappa3x2**2*MDarkq3**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MC**2 + MC**4 - 2*MassX**2*MDarkq3**2 - 2*MC**2*MDarkq3**2 + MDarkq3**4))/(32.*cmath.pi*abs(MDarkq3)**3)',
+                                       (P.X,P.t__tilde__):'((-3*Kappa3x3**2*MassX**2 + 3*Kappa3x3**2*MDarkq3**2 + 3*Kappa3x3**2*MT**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq3**2 + MDarkq3**4 - 2*MassX**2*MT**2 - 2*MDarkq3**2*MT**2 + MT**4))/(32.*cmath.pi*abs(MDarkq3)**3)',
+                                       (P.X,P.u__tilde__):'((-3*Kappa3x1**2*MassX**2 + 3*Kappa3x1**2*MDarkq3**2 + 3*Kappa3x1**2*MU**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq3**2 + MDarkq3**4 - 2*MassX**2*MU**2 - 2*MDarkq3**2*MU**2 + MU**4))/(32.*cmath.pi*abs(MDarkq3)**3)'})
 
 Decay_e__minus__ = Decay(name = 'Decay_e__minus__',
                          particle = P.e__minus__,
@@ -79,9 +79,9 @@ Decay_t = Decay(name = 'Decay_t',
                 partial_widths = {(P.W__plus__,P.b):'(((3*CKM3x3*ee**2*MB**2*complexconjugate(CKM3x3))/(2.*sw**2) + (3*CKM3x3*ee**2*MT**2*complexconjugate(CKM3x3))/(2.*sw**2) + (3*CKM3x3*ee**2*MB**4*complexconjugate(CKM3x3))/(2.*MW**2*sw**2) - (3*CKM3x3*ee**2*MB**2*MT**2*complexconjugate(CKM3x3))/(MW**2*sw**2) + (3*CKM3x3*ee**2*MT**4*complexconjugate(CKM3x3))/(2.*MW**2*sw**2) - (3*CKM3x3*ee**2*MW**2*complexconjugate(CKM3x3))/sw**2)*cmath.sqrt(MB**4 - 2*MB**2*MT**2 + MT**4 - 2*MB**2*MW**2 - 2*MT**2*MW**2 + MW**4))/(96.*cmath.pi*abs(MT)**3)',
                                   (P.W__plus__,P.d):'(((3*CKM3x1*ee**2*MD**2*complexconjugate(CKM3x1))/(2.*sw**2) + (3*CKM3x1*ee**2*MT**2*complexconjugate(CKM3x1))/(2.*sw**2) + (3*CKM3x1*ee**2*MD**4*complexconjugate(CKM3x1))/(2.*MW**2*sw**2) - (3*CKM3x1*ee**2*MD**2*MT**2*complexconjugate(CKM3x1))/(MW**2*sw**2) + (3*CKM3x1*ee**2*MT**4*complexconjugate(CKM3x1))/(2.*MW**2*sw**2) - (3*CKM3x1*ee**2*MW**2*complexconjugate(CKM3x1))/sw**2)*cmath.sqrt(MD**4 - 2*MD**2*MT**2 + MT**4 - 2*MD**2*MW**2 - 2*MT**2*MW**2 + MW**4))/(96.*cmath.pi*abs(MT)**3)',
                                   (P.W__plus__,P.s):'(((3*CKM3x2*ee**2*MS**2*complexconjugate(CKM3x2))/(2.*sw**2) + (3*CKM3x2*ee**2*MT**2*complexconjugate(CKM3x2))/(2.*sw**2) + (3*CKM3x2*ee**2*MS**4*complexconjugate(CKM3x2))/(2.*MW**2*sw**2) - (3*CKM3x2*ee**2*MS**2*MT**2*complexconjugate(CKM3x2))/(MW**2*sw**2) + (3*CKM3x2*ee**2*MT**4*complexconjugate(CKM3x2))/(2.*MW**2*sw**2) - (3*CKM3x2*ee**2*MW**2*complexconjugate(CKM3x2))/sw**2)*cmath.sqrt(MS**4 - 2*MS**2*MT**2 + MT**4 - 2*MS**2*MW**2 - 2*MT**2*MW**2 + MW**4))/(96.*cmath.pi*abs(MT)**3)',
-                                  (P.X,P.dDark1):'((-3*Kappa1x3**2*MassX**2 + 3*Kappa1x3**2*MDarkq1**2 + 3*Kappa1x3**2*MT**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq1**2 + MDarkq1**4 - 2*MassX**2*MT**2 - 2*MDarkq1**2*MT**2 + MT**4))/(96.*cmath.pi*abs(MT)**3)',
-                                  (P.X,P.dDark2):'((-3*Kappa2x3**2*MassX**2 + 3*Kappa2x3**2*MDarkq2**2 + 3*Kappa2x3**2*MT**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq2**2 + MDarkq2**4 - 2*MassX**2*MT**2 - 2*MDarkq2**2*MT**2 + MT**4))/(96.*cmath.pi*abs(MT)**3)',
-                                  (P.X,P.dDark3):'((-3*Kappa3x3**2*MassX**2 + 3*Kappa3x3**2*MDarkq3**2 + 3*Kappa3x3**2*MT**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq3**2 + MDarkq3**4 - 2*MassX**2*MT**2 - 2*MDarkq3**2*MT**2 + MT**4))/(96.*cmath.pi*abs(MT)**3)'})
+                                  (P.X,P.dDark1__tilde__):'((-3*Kappa1x3**2*MassX**2 + 3*Kappa1x3**2*MDarkq1**2 + 3*Kappa1x3**2*MT**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq1**2 + MDarkq1**4 - 2*MassX**2*MT**2 - 2*MDarkq1**2*MT**2 + MT**4))/(96.*cmath.pi*abs(MT)**3)',
+                                  (P.X,P.dDark2__tilde__):'((-3*Kappa2x3**2*MassX**2 + 3*Kappa2x3**2*MDarkq2**2 + 3*Kappa2x3**2*MT**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq2**2 + MDarkq2**4 - 2*MassX**2*MT**2 - 2*MDarkq2**2*MT**2 + MT**4))/(96.*cmath.pi*abs(MT)**3)',
+                                  (P.X,P.dDark3__tilde__):'((-3*Kappa3x3**2*MassX**2 + 3*Kappa3x3**2*MDarkq3**2 + 3*Kappa3x3**2*MT**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq3**2 + MDarkq3**4 - 2*MassX**2*MT**2 - 2*MDarkq3**2*MT**2 + MT**4))/(96.*cmath.pi*abs(MT)**3)'})
 
 Decay_ta__minus__ = Decay(name = 'Decay_ta__minus__',
                           particle = P.ta__minus__,
@@ -92,9 +92,9 @@ Decay_u = Decay(name = 'Decay_u',
                 partial_widths = {(P.W__plus__,P.b):'(((3*CKM1x3*ee**2*MB**2*complexconjugate(CKM1x3))/(2.*sw**2) + (3*CKM1x3*ee**2*MU**2*complexconjugate(CKM1x3))/(2.*sw**2) + (3*CKM1x3*ee**2*MB**4*complexconjugate(CKM1x3))/(2.*MW**2*sw**2) - (3*CKM1x3*ee**2*MB**2*MU**2*complexconjugate(CKM1x3))/(MW**2*sw**2) + (3*CKM1x3*ee**2*MU**4*complexconjugate(CKM1x3))/(2.*MW**2*sw**2) - (3*CKM1x3*ee**2*MW**2*complexconjugate(CKM1x3))/sw**2)*cmath.sqrt(MB**4 - 2*MB**2*MU**2 + MU**4 - 2*MB**2*MW**2 - 2*MU**2*MW**2 + MW**4))/(96.*cmath.pi*abs(MU)**3)',
                                   (P.W__plus__,P.d):'(((3*CKM1x1*ee**2*MD**2*complexconjugate(CKM1x1))/(2.*sw**2) + (3*CKM1x1*ee**2*MU**2*complexconjugate(CKM1x1))/(2.*sw**2) + (3*CKM1x1*ee**2*MD**4*complexconjugate(CKM1x1))/(2.*MW**2*sw**2) - (3*CKM1x1*ee**2*MD**2*MU**2*complexconjugate(CKM1x1))/(MW**2*sw**2) + (3*CKM1x1*ee**2*MU**4*complexconjugate(CKM1x1))/(2.*MW**2*sw**2) - (3*CKM1x1*ee**2*MW**2*complexconjugate(CKM1x1))/sw**2)*cmath.sqrt(MD**4 - 2*MD**2*MU**2 + MU**4 - 2*MD**2*MW**2 - 2*MU**2*MW**2 + MW**4))/(96.*cmath.pi*abs(MU)**3)',
                                   (P.W__plus__,P.s):'(((3*CKM1x2*ee**2*MS**2*complexconjugate(CKM1x2))/(2.*sw**2) + (3*CKM1x2*ee**2*MU**2*complexconjugate(CKM1x2))/(2.*sw**2) + (3*CKM1x2*ee**2*MS**4*complexconjugate(CKM1x2))/(2.*MW**2*sw**2) - (3*CKM1x2*ee**2*MS**2*MU**2*complexconjugate(CKM1x2))/(MW**2*sw**2) + (3*CKM1x2*ee**2*MU**4*complexconjugate(CKM1x2))/(2.*MW**2*sw**2) - (3*CKM1x2*ee**2*MW**2*complexconjugate(CKM1x2))/sw**2)*cmath.sqrt(MS**4 - 2*MS**2*MU**2 + MU**4 - 2*MS**2*MW**2 - 2*MU**2*MW**2 + MW**4))/(96.*cmath.pi*abs(MU)**3)',
-                                  (P.X,P.dDark1):'((-3*Kappa1x1**2*MassX**2 + 3*Kappa1x1**2*MDarkq1**2 + 3*Kappa1x1**2*MU**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq1**2 + MDarkq1**4 - 2*MassX**2*MU**2 - 2*MDarkq1**2*MU**2 + MU**4))/(96.*cmath.pi*abs(MU)**3)',
-                                  (P.X,P.dDark2):'((-3*Kappa2x1**2*MassX**2 + 3*Kappa2x1**2*MDarkq2**2 + 3*Kappa2x1**2*MU**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq2**2 + MDarkq2**4 - 2*MassX**2*MU**2 - 2*MDarkq2**2*MU**2 + MU**4))/(96.*cmath.pi*abs(MU)**3)',
-                                  (P.X,P.dDark3):'((-3*Kappa3x1**2*MassX**2 + 3*Kappa3x1**2*MDarkq3**2 + 3*Kappa3x1**2*MU**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq3**2 + MDarkq3**4 - 2*MassX**2*MU**2 - 2*MDarkq3**2*MU**2 + MU**4))/(96.*cmath.pi*abs(MU)**3)'})
+                                  (P.X,P.dDark1__tilde__):'((-3*Kappa1x1**2*MassX**2 + 3*Kappa1x1**2*MDarkq1**2 + 3*Kappa1x1**2*MU**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq1**2 + MDarkq1**4 - 2*MassX**2*MU**2 - 2*MDarkq1**2*MU**2 + MU**4))/(96.*cmath.pi*abs(MU)**3)',
+                                  (P.X,P.dDark2__tilde__):'((-3*Kappa2x1**2*MassX**2 + 3*Kappa2x1**2*MDarkq2**2 + 3*Kappa2x1**2*MU**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq2**2 + MDarkq2**4 - 2*MassX**2*MU**2 - 2*MDarkq2**2*MU**2 + MU**4))/(96.*cmath.pi*abs(MU)**3)',
+                                  (P.X,P.dDark3__tilde__):'((-3*Kappa3x1**2*MassX**2 + 3*Kappa3x1**2*MDarkq3**2 + 3*Kappa3x1**2*MU**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq3**2 + MDarkq3**4 - 2*MassX**2*MU**2 - 2*MDarkq3**2*MU**2 + MU**4))/(96.*cmath.pi*abs(MU)**3)'})
 
 Decay_W__plus__ = Decay(name = 'Decay_W__plus__',
                         particle = P.W__plus__,
@@ -113,15 +113,15 @@ Decay_W__plus__ = Decay(name = 'Decay_W__plus__',
 
 Decay_X = Decay(name = 'Decay_X',
                 particle = P.X,
-                partial_widths = {(P.c,P.dDark1__tilde__):'((3*Kappa1x2**2*MassX**2 - 3*Kappa1x2**2*MC**2 - 3*Kappa1x2**2*MDarkq1**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MC**2 + MC**4 - 2*MassX**2*MDarkq1**2 - 2*MC**2*MDarkq1**2 + MDarkq1**4))/(48.*cmath.pi*abs(MassX)**3)',
-                                  (P.c,P.dDark2__tilde__):'((3*Kappa2x2**2*MassX**2 - 3*Kappa2x2**2*MC**2 - 3*Kappa2x2**2*MDarkq2**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MC**2 + MC**4 - 2*MassX**2*MDarkq2**2 - 2*MC**2*MDarkq2**2 + MDarkq2**4))/(48.*cmath.pi*abs(MassX)**3)',
-                                  (P.c,P.dDark3__tilde__):'((3*Kappa3x2**2*MassX**2 - 3*Kappa3x2**2*MC**2 - 3*Kappa3x2**2*MDarkq3**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MC**2 + MC**4 - 2*MassX**2*MDarkq3**2 - 2*MC**2*MDarkq3**2 + MDarkq3**4))/(48.*cmath.pi*abs(MassX)**3)',
-                                  (P.t,P.dDark1__tilde__):'((3*Kappa1x3**2*MassX**2 - 3*Kappa1x3**2*MDarkq1**2 - 3*Kappa1x3**2*MT**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq1**2 + MDarkq1**4 - 2*MassX**2*MT**2 - 2*MDarkq1**2*MT**2 + MT**4))/(48.*cmath.pi*abs(MassX)**3)',
-                                  (P.t,P.dDark2__tilde__):'((3*Kappa2x3**2*MassX**2 - 3*Kappa2x3**2*MDarkq2**2 - 3*Kappa2x3**2*MT**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq2**2 + MDarkq2**4 - 2*MassX**2*MT**2 - 2*MDarkq2**2*MT**2 + MT**4))/(48.*cmath.pi*abs(MassX)**3)',
-                                  (P.t,P.dDark3__tilde__):'((3*Kappa3x3**2*MassX**2 - 3*Kappa3x3**2*MDarkq3**2 - 3*Kappa3x3**2*MT**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq3**2 + MDarkq3**4 - 2*MassX**2*MT**2 - 2*MDarkq3**2*MT**2 + MT**4))/(48.*cmath.pi*abs(MassX)**3)',
-                                  (P.u,P.dDark1__tilde__):'((3*Kappa1x1**2*MassX**2 - 3*Kappa1x1**2*MDarkq1**2 - 3*Kappa1x1**2*MU**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq1**2 + MDarkq1**4 - 2*MassX**2*MU**2 - 2*MDarkq1**2*MU**2 + MU**4))/(48.*cmath.pi*abs(MassX)**3)',
-                                  (P.u,P.dDark2__tilde__):'((3*Kappa2x1**2*MassX**2 - 3*Kappa2x1**2*MDarkq2**2 - 3*Kappa2x1**2*MU**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq2**2 + MDarkq2**4 - 2*MassX**2*MU**2 - 2*MDarkq2**2*MU**2 + MU**4))/(48.*cmath.pi*abs(MassX)**3)',
-                                  (P.u,P.dDark3__tilde__):'((3*Kappa3x1**2*MassX**2 - 3*Kappa3x1**2*MDarkq3**2 - 3*Kappa3x1**2*MU**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq3**2 + MDarkq3**4 - 2*MassX**2*MU**2 - 2*MDarkq3**2*MU**2 + MU**4))/(48.*cmath.pi*abs(MassX)**3)'})
+                partial_widths = {(P.c,P.dDark1):'((3*Kappa1x2**2*MassX**2 - 3*Kappa1x2**2*MC**2 - 3*Kappa1x2**2*MDarkq1**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MC**2 + MC**4 - 2*MassX**2*MDarkq1**2 - 2*MC**2*MDarkq1**2 + MDarkq1**4))/(48.*cmath.pi*abs(MassX)**3)',
+                                  (P.c,P.dDark2):'((3*Kappa2x2**2*MassX**2 - 3*Kappa2x2**2*MC**2 - 3*Kappa2x2**2*MDarkq2**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MC**2 + MC**4 - 2*MassX**2*MDarkq2**2 - 2*MC**2*MDarkq2**2 + MDarkq2**4))/(48.*cmath.pi*abs(MassX)**3)',
+                                  (P.c,P.dDark3):'((3*Kappa3x2**2*MassX**2 - 3*Kappa3x2**2*MC**2 - 3*Kappa3x2**2*MDarkq3**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MC**2 + MC**4 - 2*MassX**2*MDarkq3**2 - 2*MC**2*MDarkq3**2 + MDarkq3**4))/(48.*cmath.pi*abs(MassX)**3)',
+                                  (P.dDark1,P.t):'((3*Kappa1x3**2*MassX**2 - 3*Kappa1x3**2*MDarkq1**2 - 3*Kappa1x3**2*MT**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq1**2 + MDarkq1**4 - 2*MassX**2*MT**2 - 2*MDarkq1**2*MT**2 + MT**4))/(48.*cmath.pi*abs(MassX)**3)',
+                                  (P.dDark1,P.u):'((3*Kappa1x1**2*MassX**2 - 3*Kappa1x1**2*MDarkq1**2 - 3*Kappa1x1**2*MU**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq1**2 + MDarkq1**4 - 2*MassX**2*MU**2 - 2*MDarkq1**2*MU**2 + MU**4))/(48.*cmath.pi*abs(MassX)**3)',
+                                  (P.dDark2,P.t):'((3*Kappa2x3**2*MassX**2 - 3*Kappa2x3**2*MDarkq2**2 - 3*Kappa2x3**2*MT**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq2**2 + MDarkq2**4 - 2*MassX**2*MT**2 - 2*MDarkq2**2*MT**2 + MT**4))/(48.*cmath.pi*abs(MassX)**3)',
+                                  (P.dDark2,P.u):'((3*Kappa2x1**2*MassX**2 - 3*Kappa2x1**2*MDarkq2**2 - 3*Kappa2x1**2*MU**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq2**2 + MDarkq2**4 - 2*MassX**2*MU**2 - 2*MDarkq2**2*MU**2 + MU**4))/(48.*cmath.pi*abs(MassX)**3)',
+                                  (P.dDark3,P.t):'((3*Kappa3x3**2*MassX**2 - 3*Kappa3x3**2*MDarkq3**2 - 3*Kappa3x3**2*MT**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq3**2 + MDarkq3**4 - 2*MassX**2*MT**2 - 2*MDarkq3**2*MT**2 + MT**4))/(48.*cmath.pi*abs(MassX)**3)',
+                                  (P.dDark3,P.u):'((3*Kappa3x1**2*MassX**2 - 3*Kappa3x1**2*MDarkq3**2 - 3*Kappa3x1**2*MU**2)*cmath.sqrt(MassX**4 - 2*MassX**2*MDarkq3**2 + MDarkq3**4 - 2*MassX**2*MU**2 - 2*MDarkq3**2*MU**2 + MU**4))/(48.*cmath.pi*abs(MassX)**3)'})
 
 Decay_Z = Decay(name = 'Decay_Z',
                 particle = P.Z,
@@ -138,5 +138,5 @@ Decay_Z = Decay(name = 'Decay_Z',
                                   (P.vm,P.vm__tilde__):'(MZ**2*(ee**2*MZ**2 + (cw**2*ee**2*MZ**2)/(2.*sw**2) + (ee**2*MZ**2*sw**2)/(2.*cw**2)))/(48.*cmath.pi*abs(MZ)**3)',
                                   (P.vt,P.vt__tilde__):'(MZ**2*(ee**2*MZ**2 + (cw**2*ee**2*MZ**2)/(2.*sw**2) + (ee**2*MZ**2*sw**2)/(2.*cw**2)))/(48.*cmath.pi*abs(MZ)**3)',
                                   (P.W__minus__,P.W__plus__):'(((-12*cw**2*ee**2*MW**2)/sw**2 - (17*cw**2*ee**2*MZ**2)/sw**2 + (4*cw**2*ee**2*MZ**4)/(MW**2*sw**2) + (cw**2*ee**2*MZ**6)/(4.*MW**4*sw**2))*cmath.sqrt(-4*MW**2*MZ**2 + MZ**4))/(48.*cmath.pi*abs(MZ)**3)',
-                                  (P.X__tilde__,P.X):'(((-4*ee**2*MassX**2*sw**2)/(3.*cw**2) + (ee**2*MZ**2*sw**2)/(3.*cw**2))*cmath.sqrt(-4*MassX**2*MZ**2 + MZ**4))/(48.*cmath.pi*abs(MZ)**3)'})
+                                  (P.X__tilde__,P.X):'(((-16*ee**2*MassX**2*sw**2)/(3.*cw**2) + (4*ee**2*MZ**2*sw**2)/(3.*cw**2))*cmath.sqrt(-4*MassX**2*MZ**2 + MZ**4))/(48.*cmath.pi*abs(MZ)**3)'})
 

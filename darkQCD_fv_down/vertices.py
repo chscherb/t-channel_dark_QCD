@@ -1,6 +1,6 @@
 # This file was automatically created by FeynRules 2.3.49
 # Mathematica version: 13.0.1 for Linux x86 (64-bit) (January 29, 2022)
-# Date: Fri 24 Mar 2023 17:44:07
+# Date: Mon 19 Oct 2026 16:31:11
 
 
 from object_library import all_vertices, Vertex
@@ -142,55 +142,55 @@ V_22 = Vertex(name = 'V_22',
               couplings = {(0,0):C.GC_2})
 
 V_23 = Vertex(name = 'V_23',
-              particles = [ P.dDark1__tilde__, P.d, P.X__tilde__ ],
+              particles = [ P.s, P.dDark1, P.X__tilde__ ],
+              color = [ 'Identity(1,3)' ],
+              lorentz = [ L.FFS1 ],
+              couplings = {(0,0):C.GC_14})
+
+V_24 = Vertex(name = 'V_24',
+              particles = [ P.s, P.dDark2, P.X__tilde__ ],
+              color = [ 'Identity(1,3)' ],
+              lorentz = [ L.FFS1 ],
+              couplings = {(0,0):C.GC_17})
+
+V_25 = Vertex(name = 'V_25',
+              particles = [ P.s, P.dDark3, P.X__tilde__ ],
+              color = [ 'Identity(1,3)' ],
+              lorentz = [ L.FFS1 ],
+              couplings = {(0,0):C.GC_20})
+
+V_26 = Vertex(name = 'V_26',
+              particles = [ P.dDark1, P.d, P.X__tilde__ ],
               color = [ 'Identity(2,3)' ],
               lorentz = [ L.FFS1 ],
               couplings = {(0,0):C.GC_13})
 
-V_24 = Vertex(name = 'V_24',
-              particles = [ P.dDark1__tilde__, P.s, P.X__tilde__ ],
-              color = [ 'Identity(2,3)' ],
-              lorentz = [ L.FFS1 ],
-              couplings = {(0,0):C.GC_14})
-
-V_25 = Vertex(name = 'V_25',
-              particles = [ P.dDark1__tilde__, P.b, P.X__tilde__ ],
+V_27 = Vertex(name = 'V_27',
+              particles = [ P.dDark1, P.b, P.X__tilde__ ],
               color = [ 'Identity(2,3)' ],
               lorentz = [ L.FFS1 ],
               couplings = {(0,0):C.GC_15})
 
-V_26 = Vertex(name = 'V_26',
-              particles = [ P.dDark2__tilde__, P.d, P.X__tilde__ ],
+V_28 = Vertex(name = 'V_28',
+              particles = [ P.dDark2, P.d, P.X__tilde__ ],
               color = [ 'Identity(2,3)' ],
               lorentz = [ L.FFS1 ],
               couplings = {(0,0):C.GC_16})
 
-V_27 = Vertex(name = 'V_27',
-              particles = [ P.dDark2__tilde__, P.s, P.X__tilde__ ],
-              color = [ 'Identity(2,3)' ],
-              lorentz = [ L.FFS1 ],
-              couplings = {(0,0):C.GC_17})
-
-V_28 = Vertex(name = 'V_28',
-              particles = [ P.dDark2__tilde__, P.b, P.X__tilde__ ],
+V_29 = Vertex(name = 'V_29',
+              particles = [ P.dDark2, P.b, P.X__tilde__ ],
               color = [ 'Identity(2,3)' ],
               lorentz = [ L.FFS1 ],
               couplings = {(0,0):C.GC_18})
 
-V_29 = Vertex(name = 'V_29',
-              particles = [ P.dDark3__tilde__, P.d, P.X__tilde__ ],
+V_30 = Vertex(name = 'V_30',
+              particles = [ P.dDark3, P.d, P.X__tilde__ ],
               color = [ 'Identity(2,3)' ],
               lorentz = [ L.FFS1 ],
               couplings = {(0,0):C.GC_19})
 
-V_30 = Vertex(name = 'V_30',
-              particles = [ P.dDark3__tilde__, P.s, P.X__tilde__ ],
-              color = [ 'Identity(2,3)' ],
-              lorentz = [ L.FFS1 ],
-              couplings = {(0,0):C.GC_20})
-
 V_31 = Vertex(name = 'V_31',
-              particles = [ P.dDark3__tilde__, P.b, P.X__tilde__ ],
+              particles = [ P.dDark3, P.b, P.X__tilde__ ],
               color = [ 'Identity(2,3)' ],
               lorentz = [ L.FFS1 ],
               couplings = {(0,0):C.GC_21})
@@ -208,56 +208,56 @@ V_33 = Vertex(name = 'V_33',
               couplings = {(0,0):C.GC_11})
 
 V_34 = Vertex(name = 'V_34',
-              particles = [ P.d__tilde__, P.dDark1, P.X ],
-              color = [ 'Identity(1,3)' ],
-              lorentz = [ L.FFS2 ],
-              couplings = {(0,0):C.GC_13})
-
-V_35 = Vertex(name = 'V_35',
-              particles = [ P.s__tilde__, P.dDark1, P.X ],
+              particles = [ P.s__tilde__, P.dDark1__tilde__, P.X ],
               color = [ 'Identity(1,3)' ],
               lorentz = [ L.FFS2 ],
               couplings = {(0,0):C.GC_14})
 
-V_36 = Vertex(name = 'V_36',
-              particles = [ P.b__tilde__, P.dDark1, P.X ],
-              color = [ 'Identity(1,3)' ],
-              lorentz = [ L.FFS2 ],
-              couplings = {(0,0):C.GC_15})
-
-V_37 = Vertex(name = 'V_37',
-              particles = [ P.d__tilde__, P.dDark2, P.X ],
-              color = [ 'Identity(1,3)' ],
-              lorentz = [ L.FFS2 ],
-              couplings = {(0,0):C.GC_16})
-
-V_38 = Vertex(name = 'V_38',
-              particles = [ P.s__tilde__, P.dDark2, P.X ],
+V_35 = Vertex(name = 'V_35',
+              particles = [ P.s__tilde__, P.dDark2__tilde__, P.X ],
               color = [ 'Identity(1,3)' ],
               lorentz = [ L.FFS2 ],
               couplings = {(0,0):C.GC_17})
 
-V_39 = Vertex(name = 'V_39',
-              particles = [ P.b__tilde__, P.dDark2, P.X ],
-              color = [ 'Identity(1,3)' ],
-              lorentz = [ L.FFS2 ],
-              couplings = {(0,0):C.GC_18})
-
-V_40 = Vertex(name = 'V_40',
-              particles = [ P.d__tilde__, P.dDark3, P.X ],
-              color = [ 'Identity(1,3)' ],
-              lorentz = [ L.FFS2 ],
-              couplings = {(0,0):C.GC_19})
-
-V_41 = Vertex(name = 'V_41',
-              particles = [ P.s__tilde__, P.dDark3, P.X ],
+V_36 = Vertex(name = 'V_36',
+              particles = [ P.s__tilde__, P.dDark3__tilde__, P.X ],
               color = [ 'Identity(1,3)' ],
               lorentz = [ L.FFS2 ],
               couplings = {(0,0):C.GC_20})
 
+V_37 = Vertex(name = 'V_37',
+              particles = [ P.dDark1__tilde__, P.d__tilde__, P.X ],
+              color = [ 'Identity(2,3)' ],
+              lorentz = [ L.FFS2 ],
+              couplings = {(0,0):C.GC_13})
+
+V_38 = Vertex(name = 'V_38',
+              particles = [ P.dDark1__tilde__, P.b__tilde__, P.X ],
+              color = [ 'Identity(2,3)' ],
+              lorentz = [ L.FFS2 ],
+              couplings = {(0,0):C.GC_15})
+
+V_39 = Vertex(name = 'V_39',
+              particles = [ P.dDark2__tilde__, P.d__tilde__, P.X ],
+              color = [ 'Identity(2,3)' ],
+              lorentz = [ L.FFS2 ],
+              couplings = {(0,0):C.GC_16})
+
+V_40 = Vertex(name = 'V_40',
+              particles = [ P.dDark2__tilde__, P.b__tilde__, P.X ],
+              color = [ 'Identity(2,3)' ],
+              lorentz = [ L.FFS2 ],
+              couplings = {(0,0):C.GC_18})
+
+V_41 = Vertex(name = 'V_41',
+              particles = [ P.dDark3__tilde__, P.d__tilde__, P.X ],
+              color = [ 'Identity(2,3)' ],
+              lorentz = [ L.FFS2 ],
+              couplings = {(0,0):C.GC_19})
+
 V_42 = Vertex(name = 'V_42',
-              particles = [ P.b__tilde__, P.dDark3, P.X ],
-              color = [ 'Identity(1,3)' ],
+              particles = [ P.dDark3__tilde__, P.b__tilde__, P.X ],
+              color = [ 'Identity(2,3)' ],
               lorentz = [ L.FFS2 ],
               couplings = {(0,0):C.GC_21})
 

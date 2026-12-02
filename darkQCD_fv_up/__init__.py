@@ -45,6 +45,6 @@ else:
 gauge = [0]
 
 
-__author__ = "H.Mies"
+__author__ = "H.Mies, C.Scherb"
 __date__ = "13.11.2018"
-__version__= "1.0"
+__version__= "2.0"

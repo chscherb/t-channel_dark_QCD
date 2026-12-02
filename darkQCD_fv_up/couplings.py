@@ -1,6 +1,6 @@
 # This file was automatically created by FeynRules 2.3.49
 # Mathematica version: 13.0.1 for Linux x86 (64-bit) (January 29, 2022)
-# Date: Wed 5 Apr 2023 15:13:28
+# Date: Tue 1 Dec 2026 17:14:55
 
 
 from object_library import all_couplings, Coupling
@@ -14,7 +14,7 @@ GC_1 = Coupling(name = 'GC_1',
                 order = {'QED':1})
 
 GC_2 = Coupling(name = 'GC_2',
-                value = '(ee*complex(0,1))/3.',
+                value = '(-2*ee*complex(0,1))/3.',
                 order = {'QED':1})
 
 GC_3 = Coupling(name = 'GC_3',
@@ -30,7 +30,7 @@ GC_5 = Coupling(name = 'GC_5',
                 order = {'QED':1})
 
 GC_6 = Coupling(name = 'GC_6',
-                value = '(2*ee**2*complex(0,1))/9.',
+                value = '(8*ee**2*complex(0,1))/9.',
                 order = {'QED':2})
 
 GC_7 = Coupling(name = 'GC_7',
@@ -50,7 +50,7 @@ GC_10 = Coupling(name = 'GC_10',
                  order = {'QCD':1})
 
 GC_11 = Coupling(name = 'GC_11',
-                 value = '(-2*ee*complex(0,1)*G)/3.',
+                 value = '(4*ee*complex(0,1)*G)/3.',
                  order = {'QCD':1,'QED':1})
 
 GC_12 = Coupling(name = 'GC_12',
@@ -166,15 +166,15 @@ GC_39 = Coupling(name = 'GC_39',
                  order = {'QED':1})
 
 GC_40 = Coupling(name = 'GC_40',
-                 value = '-0.3333333333333333*(ee*complex(0,1)*sw)/cw',
-                 order = {'QED':1})
-
-GC_41 = Coupling(name = 'GC_41',
                  value = '(ee*complex(0,1)*sw)/(3.*cw)',
                  order = {'QED':1})
 
-GC_42 = Coupling(name = 'GC_42',
+GC_41 = Coupling(name = 'GC_41',
                  value = '(-2*ee*complex(0,1)*sw)/(3.*cw)',
+                 order = {'QED':1})
+
+GC_42 = Coupling(name = 'GC_42',
+                 value = '(2*ee*complex(0,1)*sw)/(3.*cw)',
                  order = {'QED':1})
 
 GC_43 = Coupling(name = 'GC_43',
@@ -182,15 +182,15 @@ GC_43 = Coupling(name = 'GC_43',
                  order = {'QED':1})
 
 GC_44 = Coupling(name = 'GC_44',
-                 value = '(-2*ee**2*complex(0,1)*sw)/(9.*cw)',
+                 value = '(-8*ee**2*complex(0,1)*sw)/(9.*cw)',
                  order = {'QED':2})
 
 GC_45 = Coupling(name = 'GC_45',
-                 value = '(2*ee*complex(0,1)*G*sw)/(3.*cw)',
+                 value = '(-4*ee*complex(0,1)*G*sw)/(3.*cw)',
                  order = {'QCD':1,'QED':1})
 
 GC_46 = Coupling(name = 'GC_46',
-                 value = '(2*ee**2*complex(0,1)*sw**2)/(9.*cw**2)',
+                 value = '(8*ee**2*complex(0,1)*sw**2)/(9.*cw**2)',
                  order = {'QED':2})
 
 GC_47 = Coupling(name = 'GC_47',
