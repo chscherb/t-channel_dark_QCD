@@ -814,8 +814,12 @@ LkinDarkq:= Block[{mu},ExpandIndices[I*(dqDarkbar.Ga[mu].DC[dqDark,mu])]];
 (* LMDarkq:=ExpandIndices[-MDarkq dRDarkbar.dRDark]; *)
 LkinX:= Block[{mm,mu},ExpandIndices[DC[XYbar[mm],mu] DC[XY[mm],mu]]];
 (* LMX:=-mX^2 Xbar[pp,mm] X[pp,mm]; *)
-LKappaInt:=Block[{sp,mm},ExpandIndices[-Kappa[bb,aa] dRbar[sp,aa,mm].dqDark[sp,bb] XY[mm]]];
-LDark:= LkinDarkq+LkinX+LKappaInt+HC[LKappaInt];
+
+(* this is the line I'm working on right now *)
+LKappaInt:=Block[{sp,mm},ExpandIndices[-Kappa[bb,aa] CC[dRbar][sp,aa,mm].dqDark[sp,bb] XYbar[mm]]];
+
+
+LDark:=  LkinDarkq+LkinX  +LKappaInt+HC[LKappaInt];
 
 LYukawa := Block[{sp,ii,jj,cc,ff1,ff2,ff3,yuk,feynmangaugerules},
   feynmangaugerules = If[Not[FeynmanGauge], {G0|GP|GPbar ->0}, {}];

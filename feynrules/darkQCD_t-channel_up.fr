@@ -814,7 +814,9 @@ LkinDarkq:= Block[{mu},ExpandIndices[I*(dqDarkbar.Ga[mu].DC[dqDark,mu])]];
 (* LMDarkq:=ExpandIndices[-MDarkq dRDarkbar.dRDark]; *)
 LkinX:= Block[{mm,mu},ExpandIndices[DC[XYbar[mm],mu] DC[XY[mm],mu]]];
 (* LMX:=-mX^2 Xbar[pp,mm] X[pp,mm]; *)
-LKappaInt:=Block[{sp,mm},ExpandIndices[-Kappa[bb,aa] uRbar[sp,aa,mm].dqDark[sp,bb] XY[mm]]];
+
+LKappaInt:=Block[{sp,mm},ExpandIndices[-Kappa[bb,aa] CC[uRbar][sp,aa,mm].dqDark[sp,bb] XYbar[mm]]];
+
 LDark:= LkinDarkq+LkinX+LKappaInt+HC[LKappaInt];
 
 LYukawa := Block[{sp,ii,jj,cc,ff1,ff2,ff3,yuk,feynmangaugerules},
