@@ -124,7 +124,7 @@ In the in 2411.15073 described scenario fourth and higher generation dark quarks
 
 In addition, dark meson masses, lifetimes and branching ratios can be set in pythia. These are model dependent and it is recommended to set up a script to calculate them for a model and parameter choice. An example with four dark flavours is given. The model settings are specified in `input_pythia.dat`, `LHC_generate_events` writes out the shower and hadronization process for the first ten events from the provided lhe file. The output can be seen in `pythia_output.txt`. The pythia example can be called using
 
-`./LHC_generate event input_pythia.dat`
+`./LHC_generate_event input_pythia.dat`
 
 after adding it to pythias makefile. The location of the input lhe file needs to be specified in `input_pythia.dat`
 
