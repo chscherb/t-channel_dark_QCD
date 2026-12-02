@@ -815,7 +815,7 @@ LkinDarkq:= Block[{mu},ExpandIndices[I*(dqDarkbar.Ga[mu].DC[dqDark,mu])]];
 LkinX:= Block[{mm,mu},ExpandIndices[DC[XYbar[mm],mu] DC[XY[mm],mu]]];
 (* LMX:=-mX^2 Xbar[pp,mm] X[pp,mm]; *)
 
-(* this is the line I'm working on right now *)
+(* this is the updated line*)
 LKappaInt:=Block[{sp,mm},ExpandIndices[-Kappa[bb,aa] CC[dRbar][sp,aa,mm].dqDark[sp,bb] XYbar[mm]]];
 
 
