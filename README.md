@@ -1,3 +1,7 @@
+# update December 2026
+The coupling convention of the mediator to SM quarks and dark quarks was updated in the feynrules files, so that the pdg ids are consistent with Pythia's HiddenValley module. This is relevant for on-shell mediator decays in the lhe event record. If a mediator is only produced with Madgraph and the decays handled by Pythia the example input cards overwrite the lhe mediator decay table and have always used the correct Pythia pdg ig convention. The previous version can be found in the `old_coupling_convention_madgraph` branch and a version where the pdg id convention has been manually adjusted in the UFO files in the `pythia_hv_convention` branch.
+
+
 # t-channel_dark_QCD
 UFO files for a QCD like dark sector with and t-channel mediator
 
